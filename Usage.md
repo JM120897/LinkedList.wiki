@@ -35,4 +35,4 @@ You can instantiate an object from the class List using the IList interface. ILi
 * Returns the size of the list.
     
 **11.**`String toString();`
-* Accesses to the `_.toString()_` method of the elements of the list.
+* Accesses to the _`.toString()`_ method of the elements of the list.
